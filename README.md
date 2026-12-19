@@ -1,6 +1,6 @@
 ## Contas associadas e contacto
 
-* **LinkedIn:** https://www.linkedin.com/in/Dev-sodrigues-sacato
+* **LinkedIn:** https://www.linkedin.com/in/Dev-rodrigues-sacato
 * **Facebook:** https://www.facebook.com/rodrigues-hd
 * **TikTok:** https://www.tiktok.com/@devrodrigues.sacato
 * **WhatsApp:** https://wa.me/244956324378
